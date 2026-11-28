@@ -1,0 +1,58 @@
+{
+  "last": {
+    "samples": 40,
+    "valid_outputs": 40,
+    "valid_rate": 1.0,
+    "mae_valid": 1.45,
+    "mae_invalid_penalty_4": 1.45,
+    "exact": 10,
+    "peak_allocated_mib": 4111.417,
+    "peak_reserved_mib": 4136.0,
+    "target_counts": {
+      "1": 8,
+      "2": 8,
+      "3": 8,
+      "4": 8,
+      "5": 8
+    },
+    "prediction_counts": {
+      "1": 12,
+      "2": 16,
+      "3": 11,
+      "5": 1
+    }
+  },
+  "multi": {
+    "samples": 40,
+    "valid_outputs": 40,
+    "valid_rate": 1.0,
+    "mae_valid": 1.2,
+    "mae_invalid_penalty_4": 1.2,
+    "exact": 12,
+    "peak_allocated_mib": 4159.135,
+    "peak_reserved_mib": 4206.0,
+    "target_counts": {
+      "1": 8,
+      "2": 8,
+      "3": 8,
+      "4": 8,
+      "5": 8
+    },
+    "prediction_counts": {
+      "1": 4,
+      "2": 14,
+      "3": 10,
+      "4": 8,
+      "5": 4
+    }
+  },
+  "last_to_multi": {
+    "paired_samples": 40,
+    "both_valid": 40,
+    "left_mae_both_valid": 1.45,
+    "right_mae_both_valid": 1.2,
+    "improved": 15,
+    "worsened": 10,
+    "tied": 15
+  }
+}

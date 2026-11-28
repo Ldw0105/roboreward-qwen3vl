@@ -1,0 +1,26 @@
+{
+  "step": 15,
+  "adapter": "runs/tutorial-train-main/step-0015/adapter",
+  "samples": 30,
+  "valid_outputs": 30,
+  "valid_rate": 1.0,
+  "mae_valid": 1.3666666666666667,
+  "mae_invalid_penalty_4": 1.3666666666666667,
+  "exact": 10,
+  "peak_allocated_mib": 4182.054,
+  "peak_reserved_mib": 4236.0,
+  "target_counts": {
+    "1": 6,
+    "2": 6,
+    "3": 6,
+    "4": 6,
+    "5": 6
+  },
+  "prediction_counts": {
+    "1": 18,
+    "2": 4,
+    "3": 1,
+    "4": 3,
+    "5": 4
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "training_clips_available": 100,
+  "trainable_parameters": 1605632,
+  "update_steps": 50,
+  "micro_batches": 200,
+  "longest_prompt_tokens": 461,
+  "peak_allocated_mib": 4212.445,
+  "peak_reserved_mib": 4296.0,
+  "nonzero_lora_b_values": 688128,
+  "validation": [
+    {
+      "step": 15,
+      "adapter": "runs/tutorial-train-main/step-0015/adapter",
+      "samples": 30,
+      "valid_outputs": 30,
+      "valid_rate": 1.0,
+      "mae_valid": 1.3666666666666667,
+      "mae_invalid_penalty_4": 1.3666666666666667,
+      "exact": 10,
+      "peak_allocated_mib": 4182.054,
+      "peak_reserved_mib": 4236.0,
+      "target_counts": {
+        "1": 6,
+        "2": 6,
+        "3": 6,
+        "4": 6,
+        "5": 6
+      },
+      "prediction_counts": {
+        "1": 18,
+        "2": 4,
+        "3": 1,
+        "4": 3,
+        "5": 4
+      }
+    },
+    {
+      "step": 30,
+      "adapter": "runs/tutorial-train-main/step-0030/adapter",
+      "samples": 30,
+      "valid_outputs": 30,
+      "valid_rate": 1.0,
+      "mae_valid": 1.1666666666666667,
+      "mae_invalid_penalty_4": 1.1666666666666667,
+      "exact": 10,
+      "peak_allocated_mib": 4182.722,
+      "peak_reserved_mib": 4236.0,
+      "target_counts": {
+        "1": 6,
+        "2": 6,
+        "3": 6,
+        "4": 6,
+        "5": 6
+      },
+      "prediction_counts": {
+        "1": 9,
+        "2": 1,
+        "4": 14,
+        "5": 6
+      }
+    },
+    {
+      "step": 50,
+      "adapter": "runs/tutorial-train-main/step-0050/adapter",
+      "samples": 30,
+      "valid_outputs": 30,
+      "valid_rate": 1.0,
+      "mae_valid": 1.1,
+      "mae_invalid_penalty_4": 1.1,
+      "exact": 12,
+      "peak_allocated_mib": 4182.722,
+      "peak_reserved_mib": 4236.0,
+      "target_counts": {
+        "1": 6,
+        "2": 6,
+        "3": 6,
+        "4": 6,
+        "5": 6
+      },
+      "prediction_counts": {
+        "1": 10,
+        "2": 10,
+        "3": 8,
+        "4": 1,
+        "5": 1
+      }
+    }
+  ],
+  "selection_metric": "Validation MAE with 4-point penalty for invalid output, then validity, then earlier step",
+  "selected": {
+    "step": 50,
+    "adapter": "runs/tutorial-train-main/step-0050/adapter",
+    "samples": 30,
+    "valid_outputs": 30,
+    "valid_rate": 1.0,
+    "mae_valid": 1.1,
+    "mae_invalid_penalty_4": 1.1,
+    "exact": 12,
+    "peak_allocated_mib": 4182.722,
+    "peak_reserved_mib": 4236.0,
+    "target_counts": {
+      "1": 6,
+      "2": 6,
+      "3": 6,
+      "4": 6,
+      "5": 6
+    },
+    "prediction_counts": {
+      "1": 10,
+      "2": 10,
+      "3": 8,
+      "4": 1,
+      "5": 1
+    }
+  },
+  "selected_adapter_sha256": "e40a25a9caf4e79d5ce6c696171385a3c0884a98551056862af7675a65e44322"
+}

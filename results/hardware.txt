@@ -1,0 +1,12 @@
+WSL distributions
+  NAME           STATE           VERSION
+* embodied-ai    Running         2
+WSL GPU
+name, driver_version, memory.total [MiB], memory.free [MiB]
+NVIDIA GeForce RTX 4060 Laptop GPU, 610.88, 8188 MiB, 6950 MiB
+WSL Kernel
+6.18.33.2-microsoft-standard-WSL2
+WSL memory
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       664Mi       4.7Gi       3.5Mi       2.5Gi       7.0Gi
+Swap:          2.0Gi          0B       2.0Gi

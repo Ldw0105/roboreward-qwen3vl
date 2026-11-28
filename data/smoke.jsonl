@@ -1,0 +1,1 @@
+{"sample_id": "val-00000", "split": "val", "row_index": 0, "source": "berkeley_autolab_ur5", "episode": "berkeley_autolab_ur5/berkeley_autolab_ur5_originalsplit_train_index_11", "file_name": "berkeley_autolab_ur5/berkeley_autolab_ur5_originalsplit_train_index_11.mp4", "task": "Sweep the green cloth to the other side of the table", "reward": 5}

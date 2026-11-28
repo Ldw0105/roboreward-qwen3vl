@@ -1,0 +1,17 @@
+{
+  "repo": "teetone/RoboReward",
+  "revision": "469b9af76e8539e8d2ac553b081307738fd92ca5",
+  "seed": 42,
+  "metadata_sha256": {
+    "train": "f0a21f02dce886446c28a92e5203c49de068bacd81df9011fbd824e567ab2312",
+    "val": "73710f1ad522050b46e0b7f6e0ca35d6e7c0c61221b20f3f239b2dee878fdaec",
+    "test": "3901cea9a7981d2e2d9fde4225a4b2ff0ebf2f4af69fc96972a2cfbe557db0cd"
+  },
+  "manifests": {
+    "pilot.jsonl": "162ed1f257d6b6e1208a9a8f23efe773bc9c12c893e9ebee47b19941437d6643",
+    "validation.jsonl": "dc9091ae31aaa81d666b499d6128bb77be3d6bf65405a8dbfb859a35f050c0e6",
+    "test.jsonl": "c20e76bffb972e190893287c4c5b6ea84c87f3e7b927d2be0c6d33c5d88781c0"
+  },
+  "validation_per_score": 6,
+  "test_per_score": 8
+}

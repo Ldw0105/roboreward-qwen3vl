@@ -1,0 +1,11 @@
+{
+  "training_clips_available": 10,
+  "trainable_parameters": 1605632,
+  "update_steps": 2,
+  "micro_batches": 8,
+  "longest_prompt_tokens": 422,
+  "peak_allocated_mib": 4198.264,
+  "peak_reserved_mib": 4228.0,
+  "nonzero_lora_b_values": 688128,
+  "validation": []
+}

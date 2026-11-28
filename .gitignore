@@ -1,0 +1,8 @@
+/.cache/
+/.venv/
+/data/*.metadata.jsonl
+/data/videos/
+/models/
+/runs/
+__pycache__/
+*.py[cod]
